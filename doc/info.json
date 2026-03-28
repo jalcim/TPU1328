@@ -1,0 +1,29 @@
+{
+  "name": "TPU1328",
+  "design_type": "D",
+  "technology": "IHP",
+  "unique_id": "1328",
+  "license": "CERN-OHL-S-2.0",
+  "trl": 5,
+  "sealring_x": 1200,
+  "sealring_y": 1200,
+  "repository": "",
+  "pdk_version": "",
+  "process": "SG13G2",
+  "dependencies": {
+    "bondpad_70x70_novias": { "dependencies": {} },
+    "logo_nebula": { "dependencies": {} }
+  },
+  "tools": {
+    "synthesis": "Yosys",
+    "pnr": "OpenROAD",
+    "flow": "LibreLane"
+  },
+  "top_cell_name": "TPU1328",
+  "release": {
+    "version": "v.1.0.0",
+    "gds": "release/v.1.0.0/gds/TPU1328.gds",
+    "netlist": "release/v.1.0.0/netlist/TPU1328.spice",
+    "doc": "release/v.1.0.0/doc"
+  }
+}
